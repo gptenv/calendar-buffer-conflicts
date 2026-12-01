@@ -1,0 +1,42 @@
+{
+  "request": {
+    "bookings": [
+      {
+        "id": "a",
+        "room": "main",
+        "start": 60,
+        "end": 80,
+        "setup": 0,
+        "teardown": 10
+      },
+      {
+        "id": "b",
+        "room": "main",
+        "start": 85,
+        "end": 110,
+        "setup": 5,
+        "teardown": 0
+      },
+      {
+        "id": "c",
+        "room": "side",
+        "start": 85,
+        "end": 90,
+        "setup": 0,
+        "teardown": 0
+      }
+    ]
+  },
+  "result": {
+    "conflicts": [
+      {
+        "room": "main",
+        "first": "a",
+        "second": "b",
+        "start": 80,
+        "end": 90,
+        "buffer_only": true
+      }
+    ]
+  }
+}

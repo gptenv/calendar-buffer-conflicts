@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "bookings": {
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "room": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000000
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000000
+          },
+          "setup": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1440
+          },
+          "teardown": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1440
+          }
+        },
+        "required": [
+          "id",
+          "room",
+          "start",
+          "end",
+          "setup",
+          "teardown"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "bookings"
+  ],
+  "additionalProperties": false
+}
